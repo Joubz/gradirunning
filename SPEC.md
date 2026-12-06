@@ -118,6 +118,7 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
 - Bouton jaune plein : **« Télécharger l'APK »** (icône de téléchargement), puis la ligne d'infos du §1.
 - Trois pastilles sous le bouton : « Gratuit » · « Sans compte » · « 100 % hors ligne ».
 - Le bouton et la ligne d'infos sont visibles sans défiler sur un téléphone de 360 × 740 px.
+- Mise en forme (étape 2) : contenu centré ; logo affiché à 260 px de large sur mobile et 320 px sur bureau, pour tenir dans le premier écran ; le lien « Toutes les versions » vient sous les pastilles ; la ligne d'infos réserve deux lignes sur mobile (une sur bureau).
 
 ### 4.3 Aperçu (captures d'écran)
 

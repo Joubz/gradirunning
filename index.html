@@ -4,33 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GradiRunning — minuteur d'intervalles pour la course à pied (Android)</title>
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0E0E0E">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header>
-    <span>GradiRunning</span>
-    <a href="en/" hreflang="en" lang="fr" aria-label="Langue&nbsp;: français, toucher pour passer en anglais">🇫🇷</a>
+  <header class="site-header">
+    <span class="brand">GradiRunning</span>
+    <a class="lang-switch" href="en/" hreflang="en" lang="fr" aria-label="Langue&nbsp;: français, toucher pour passer en anglais">🇫🇷</a>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section>
+    <section class="hero">
       <h1>Ton coach d'intervalles, téléphone en poche.</h1>
-      <p>Prépare tes séances de fractionné, lance-les, range ton téléphone&nbsp;: GradiRunning t'annonce chaque bloc à la voix, même écran verrouillé.</p>
-      <p><a href="https://github.com/joubz/gradirunning/releases/latest/download/gradirunning.apk">Télécharger l'APK</a></p>
+      <p class="hero-lead">Prépare tes séances de fractionné, lance-les, range ton téléphone&nbsp;: GradiRunning t'annonce chaque bloc à la voix, même écran verrouillé.</p>
+      <p><a class="btn btn-primary" href="https://github.com/joubz/gradirunning/releases/latest/download/gradirunning.apk">Télécharger l'APK</a></p>
       <!-- Filled by assets/js/release.js (step 4); this text is the no-JS fallback. -->
-      <p id="release-info">Dernière version · Android 8 et plus</p>
-      <p><a href="https://github.com/joubz/gradirunning/releases" rel="noopener">Toutes les versions</a></p>
-      <ul>
+      <p id="release-info" class="release-info">Dernière version · Android 8 et plus</p>
+      <ul class="chips">
         <li>Gratuit</li>
         <li>Sans compte</li>
         <li>100&nbsp;% hors ligne</li>
       </ul>
+      <p><a class="link-quiet" href="https://github.com/joubz/gradirunning/releases" rel="noopener">Toutes les versions</a></p>
     </section>
 
     <section id="preview" aria-labelledby="preview-title">
       <h2 id="preview-title">Aperçu</h2>
-      <ul>
+      <!-- Focusable so keyboard users can scroll it horizontally on mobile. -->
+      <ul class="shots" tabindex="0" aria-labelledby="preview-title">
         <li><figure><figcaption>Tes séances, prêtes à lancer.</figcaption></figure></li>
         <li><figure><figcaption>Un seul grand chiffre, lisible d'un coup d'œil.</figcaption></figure></li>
         <li><figure><figcaption>Débutant, nouvel objectif ou amélioration de temps.</figcaption></figure></li>
@@ -42,7 +44,7 @@
 
     <section id="features" aria-labelledby="features-title">
       <h2 id="features-title">Pensé pour courir, pas pour regarder ton écran</h2>
-      <ul>
+      <ul class="cards">
         <li>
           <h3>Écran verrouillé</h3>
           <p>La séance continue téléphone en poche, écran éteint.</p>
@@ -73,7 +75,7 @@
     <section id="plans" aria-labelledby="plans-title">
       <h2 id="plans-title">Un programme pour chaque objectif</h2>
       <p>Choisis ton objectif, tes jours disponibles&nbsp;: l'app génère ton plan, avec les allures à tenir.</p>
-      <ul>
+      <ul class="cards">
         <li>
           <h3>Débutant</h3>
           <p>Tu n'as jamais couru&nbsp;? En 10&nbsp;semaines, tu cours ton premier 5&nbsp;km sans t'arrêter.</p>
@@ -87,12 +89,12 @@
           <p>Tu connais ton temps sur une distance et tu veux l'améliorer.</p>
         </li>
       </ul>
-      <p>Les plans sont indicatifs. En cas de douleur, allège ou fais une pause.</p>
+      <p class="note">Les plans sont indicatifs. En cas de douleur, allège ou fais une pause.</p>
     </section>
 
     <section id="privacy" aria-labelledby="privacy-title">
       <h2 id="privacy-title">Simple, et respectueuse</h2>
-      <ul>
+      <ul class="pair">
         <li>
           <h3>Tes données restent sur ton téléphone</h3>
           <p>Pas de compte, pas de serveur, pas de pub, pas de statistiques. L'app n'a même pas l'autorisation d'accéder à Internet.</p>
@@ -106,7 +108,7 @@
 
     <section id="install" aria-labelledby="install-title">
       <h2 id="install-title">Installer en 3&nbsp;étapes</h2>
-      <ol>
+      <ol class="steps">
         <li>
           <h3>Télécharge l'APK</h3>
           <p>Touche «&nbsp;Télécharger l'APK&nbsp;». Ton navigateur peut prévenir que ce type de fichier peut être dangereux&nbsp;: c'est normal pour une app installée hors du Play Store, choisis «&nbsp;Télécharger quand même&nbsp;».</p>
@@ -120,13 +122,13 @@
           <p>Pour que la séance ne soit jamais coupée écran verrouillé&nbsp;: dans les infos de l'app, Batterie → «&nbsp;Ne pas optimiser&nbsp;» ou «&nbsp;Sans restriction&nbsp;», et autorise l'activité en arrière-plan. C'est surtout important sur OnePlus, Xiaomi, Samsung et Huawei.</p>
         </li>
       </ol>
-      <aside aria-labelledby="update-title">
+      <aside class="callout" aria-labelledby="update-title">
         <h3 id="update-title">Mettre à jour</h3>
         <p>Télécharge simplement la nouvelle version ici et installe-la par-dessus&nbsp;: tes séances et ton historique sont gardés.</p>
       </aside>
     </section>
 
-    <section id="faq" aria-labelledby="faq-title">
+    <section id="faq" class="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Questions fréquentes</h2>
       <details>
         <summary>Pourquoi l'app n'est pas sur le Play Store&nbsp;?</summary>
@@ -146,15 +148,15 @@
       </details>
     </section>
 
-    <section id="download" aria-labelledby="download-title">
+    <section id="download" class="cta" aria-labelledby="download-title">
       <h2 id="download-title">Prêt à courir&nbsp;?</h2>
-      <p><a href="https://github.com/joubz/gradirunning/releases/latest/download/gradirunning.apk">Télécharger l'APK</a></p>
+      <p><a class="btn btn-outline" href="https://github.com/joubz/gradirunning/releases/latest/download/gradirunning.apk">Télécharger l'APK</a></p>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p>GradiRunning · fait par Joubz</p>
-    <p><a href="https://github.com/joubz/gradirunning" rel="noopener">Code source et versions sur GitHub</a></p>
+    <p><a class="link-quiet" href="https://github.com/joubz/gradirunning" rel="noopener">Code source et versions sur GitHub</a></p>
     <p>Aucun cookie, aucun suivi.</p>
   </footer>
 </body>
