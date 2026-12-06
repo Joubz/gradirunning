@@ -75,6 +75,8 @@ Comme dans l'app (décision du 21/11/2026) : le jaune doit signaler quelque chos
 
 Toutes les images sont **déjà prêtes** (préparées le 06/12/2026 à partir de `logo_gradirunning.png`, `logo_icon_gradigang_running.png` et des captures de Nathan), livrées dans `assets-gradirunning.zip` avec la bonne arborescence. Claude Code les utilise telles quelles, sans les régénérer.
 
+- Décision du 06/12/2026 : les fichiers sont placés directement à leur chemin final (`assets/img/…` et `favicon.ico` à la racine) avec `git mv`, sans modifier leur contenu. Le zip et le dossier `assets-gradirunning/` ne restent pas dans le dépôt.
+
 | Fichier | Contenu | Usage |
 |---|---|---|
 | `assets/img/logo-full.webp` (320 px), `logo-full@2x.webp` (640 px) | Logo complet, mur noir rendu transparent, recadré (ratio 1226 × 1056) | Hero |
@@ -261,6 +263,7 @@ Cibles, mesurées sur la version en ligne, en mode mobile (Lighthouse dans Chrom
 Une étape à la fois, sur la branche `site-v1`, fusionnée dans `main` par pull request. À la fin de chaque étape : résumé, puis ce que Nathan doit vérifier lui-même (sur son téléphone si besoin).
 
 1. **Structure et page française** : arborescence du §5.3, `index.html` avec tout le contenu du §4 en HTML sémantique, sans style. Vérifier dans le navigateur que tout se lit dans l'ordre.
+   - Périmètre (décision du 06/12/2026) : `index.html`, `assets/css/style.css` et `assets/js/release.js` (vides), images déplacées dans `assets/img/` et `favicon.ico` à la racine. Les autres fichiers du §5.3 (`en/`, `404.html`, `robots.txt`, `sitemap.xml`, `.nojekyll`) sont créés à leur étape (5 et 6).
 2. **Styles** : `style.css` selon le §3, mobile d'abord, puis bureau (≥ 900 px). Utiliser les skills `impeccable` et `frontend-design` pour la mise en forme, dans le respect strict de la charte (§3).
 3. **Images** : intégrer les images déjà prêtes (§3.4) avec `width`, `height`, `srcset` et `alt` ; vérifier qu'aucune ne déforme la mise en page.
 4. **Version et téléchargement** : `release.js` (§1), lien de téléchargement, repli sans JavaScript.
@@ -273,4 +276,5 @@ Une étape à la fois, sur la branche `site-v1`, fusionnée dans `main` par pull
 
 - Bandeau « This page is also available in English » sur la page française (§2) : oui / non.
 - Captures en anglais pour la page anglaise (§4.3) : oui / plus tard.
-- Textes définitifs du §4 (titre du hero en particulier).
+
+Validé le 06/12/2026 : les textes du §4 (titre du hero compris) sont définitifs. Tout changement de texte passera par une mise à jour de cette SPEC.
