@@ -199,6 +199,7 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
   - « Signaler un bug » → `mailto:FEEDBACK_EMAIL?subject=[GradiRunning]%20Bug%20(site)` ;
   - « Proposer une idée » → `FEEDBACK_FORM_URL` (nouvel onglet, `rel="noopener"`).
   - `FEEDBACK_EMAIL` et `FEEDBACK_FORM_URL` sont les mêmes que l'app (à fournir par Nathan). Tant qu'ils manquent, la ligne n'est pas affichée.
+  - Reçu le 06/12/2026 : `FEEDBACK_EMAIL` = `gradirunning.app@gmail.com`. `FEEDBACK_FORM_URL` reste à fournir.
   - Version anglaise : « Your feedback » · « Report a bug » · « Suggest an idea ».
   - Les liens restent en gris (pas de jaune, §3.2), avec des zones tactiles de 48 px minimum (§5.4).
 
@@ -255,6 +256,7 @@ Cibles, mesurées sur la version en ligne, en mode mobile (Lighthouse dans Chrom
 - **Performance** : CSS en un seul fichier (ou critique en ligne si besoin), image du hero non différée et préchargée, autres images en `loading="lazy"`, WebP, tailles adaptées (`srcset` 1x / 2x).
 - **Accessibilité (WCAG 2.2 AA)** : contrastes ≥ 4,5:1, une seule `h1`, titres dans l'ordre, liens et boutons nommés, focus clavier visible (contour jaune), zones tactiles ≥ 48 × 48 px, `prefers-reduced-motion` respecté (aucune animation sinon), page utilisable à 200 % de zoom.
 - **SEO** : `<title>` et `<meta name="description">` par langue, `canonical`, `hreflang`, `robots.txt`, `sitemap.xml` (les deux pages), balises Open Graph et Twitter Card (titre, description, `og-image.png`), données structurées JSON-LD `SoftwareApplication` (nom, `operatingSystem: Android 8.0+`, `applicationCategory: HealthApplication`, `offers` à 0 €, `downloadUrl`).
+- Mise en œuvre (étape 6) : Open Graph avec `og:locale` (`fr_FR` / `en_GB`) et dimensions de l'image ; JSON-LD avec `image` = `icon-512.png`, `inLanguage` et `url` de la page. Attention : un `robots.txt` placé dans `/gradirunning/` n'est pas lu par les moteurs (ils ne lisent que celui de la racine du domaine). Le sitemap doit donc être déclaré à la main dans Google Search Console.
 - **Bonnes pratiques** : HTTPS (fourni par GitHub Pages), aucune erreur dans la console, `<meta name="viewport">`, `rel="noopener"` sur les liens externes.
 
 ### 5.5 Textes de référence
