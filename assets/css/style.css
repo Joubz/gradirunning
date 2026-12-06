@@ -162,7 +162,6 @@ main > .hero {
 
 .hero-logo {
   width: 16.25rem;
-  aspect-ratio: 1226 / 1056;
   margin-bottom: 1.25rem;
 }
 
@@ -277,7 +276,6 @@ main > .hero {
 /* Phone-like frame drawn on the screenshot itself (no extra image). */
 .shots img {
   width: 100%;
-  aspect-ratio: 360 / 729;
   padding: 0.375rem;
   border: 1px solid var(--border);
   border-radius: 1.75rem;
