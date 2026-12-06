@@ -93,7 +93,7 @@ Toutes les images sont **déjà prêtes** (préparées le 06/12/2026 à partir d
 - Pas d'outil de build : pour changer une image, remplacer le fichier par un autre de même nom et de mêmes dimensions.
 - Chaque image a `width` et `height` dans le HTML (pas de saut de mise en page) et un texte `alt` dans la langue de la page.
 - Icônes des fonctionnalités : icônes Material Symbols (les mêmes familles que l'app) **en SVG intégré dans le HTML**, pas de police d'icônes.
-  - Choix (étape 3) : glyphes Material Icons (style plein, grille 24 px), en attendant la décision sur les SVG officiels Material Symbols. Bouton : `download`. Fonctionnalités, dans l'ordre : `lock`, `record_voice_over`, `vibration`, `music_note`, `repeat`, `event`.
+  - Choix (décision du 06/12/2026) : SVG officiels Material Symbols **Rounded**, non remplis, taille 24 (dépôt `google/material-design-icons`, dossier `symbols/web/`), copiés une fois dans le HTML. Bouton : `download`. Fonctionnalités, dans l'ordre : `lock`, `record_voice_over`, `vibration`, `music_note`, `repeat`, `event`.
   - L'icône de l'en-tête a un `alt` vide : le nom « GradiRunning » est écrit juste à côté.
 
 ### 3.5 Ton
