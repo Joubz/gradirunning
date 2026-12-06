@@ -37,6 +37,7 @@ Comme dans l'app : **français et anglais**, avec un drapeau pour passer de l'un
   - C'est un lien, nommé pour les lecteurs d'écran : « Langue : français, toucher pour passer en anglais » / « Language: English, tap to switch to French ».
   - Les drapeaux sont des emojis : rien à charger.
   - Les sections ont les mêmes ancres (en anglais) sur les deux pages : `#preview`, `#features`, `#plans`, `#privacy`, `#install`, `#faq`, `#download`.
+  - Garder l'ancre demande quelques lignes de JavaScript (décision du 06/12/2026) : au tap, le lien du drapeau reprend l'ancre actuelle de l'URL. Sans JavaScript, le drapeau ouvre le haut de l'autre page.
 - **Pas de redirection automatique** selon la langue du navigateur (Google la déconseille : elle empêche d'indexer l'autre version). **(à valider)** Option : sur la page française, si le navigateur est en anglais, un petit bandeau « This page is also available in English » avec un lien, fermable. Non prévu par défaut.
 - Les textes anglais sont la traduction fidèle des textes français du §4, au même ton (tutoiement → « you », phrases courtes). Termes de l'app repris de son `values-en/strings.xml` : « Session », « Block », « Circuit », « Pace », « Training plan », « Glossary »…
 
@@ -69,7 +70,6 @@ Comme dans l'app (décision du 21/11/2026) : le jaune doit signaler quelque chos
 
 - Police système, sans police web à télécharger : `system-ui, -apple-system, "Segoe UI", Roboto, sans-serif` (Roboto sur Android, comme l'app). Le logo graffiti suffit comme marque.
 - Tailles fluides (`clamp()`), corps de texte 16 px minimum sur mobile, interligne 1,5.
-- Chiffres à largeur fixe (`font-variant-numeric: tabular-nums`) pour le petit chrono de la section Fonctionnalités, clin d'œil à l'écran de course.
 - **Typographie française** : espace insécable (`&nbsp;` ou fine `&#8239;`) avant « : », « ? », « ! », « ; », dans « 5 km », « 10 semaines », « 7:50 /km », et entre guillemets « ».
 
 ### 3.4 Logo et images
@@ -195,7 +195,7 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
 ### 5.1 Stack
 
 - HTML, CSS et un tout petit JavaScript, écrits à la main. **Pas de framework, pas de bibliothèque, pas d'étape de build, pas de `package.json`.**
-- JavaScript limité à : l'appel à l'API GitHub du §1 (≈ 50 lignes, `defer`). La page marche entièrement sans JavaScript (ligne d'infos alors « Dernière version · Android 8 et plus »).
+- JavaScript limité à : l'appel à l'API GitHub du §1 (≈ 50 lignes, `defer`) et la reprise de l'ancre par le drapeau de langue (§2, quelques lignes). La page marche entièrement sans JavaScript (ligne d'infos alors « Dernière version · Android 8 et plus »).
 - **Aucune requête vers un autre site** que l'API GitHub et le lien de téléchargement : pas de Google Fonts, pas de CDN, pas d'analytics, pas de cookies, pas de stockage local.
 
 ### 5.2 Chemins
