@@ -39,6 +39,8 @@ Comme dans l'app : **français et anglais**, avec un drapeau pour passer de l'un
   - Les drapeaux sont des emojis : rien à charger.
   - Les sections ont les mêmes ancres (en anglais) sur les deux pages : `#preview`, `#features`, `#plans`, `#privacy`, `#install`, `#faq`, `#download`.
   - Garder l'ancre demande quelques lignes de JavaScript (décision du 06/12/2026) : au tap, le lien du drapeau reprend l'ancre actuelle de l'URL. Sans JavaScript, le drapeau ouvre le haut de l'autre page.
+  - Mise en œuvre (étape 5) : un seul attribut sur le lien, `onclick="this.hash = location.hash"`, pas de fichier JS en plus.
+- Ligne d'infos en anglais : repli « Latest version · Android 8 and later » ; `release.js` donne par exemple « Version 6.0 · Dec 6, 2026 · 10 MB ».
 - **Pas de redirection automatique** selon la langue du navigateur (Google la déconseille : elle empêche d'indexer l'autre version). **(à valider)** Option : sur la page française, si le navigateur est en anglais, un petit bandeau « This page is also available in English » avec un lien, fermable. Non prévu par défaut.
 - Les textes anglais sont la traduction fidèle des textes français du §4, au même ton (tutoiement → « you », phrases courtes). Termes de l'app repris de son `values-en/strings.xml` : « Session », « Block », « Circuit », « Pace », « Training plan », « Glossary »…
 
@@ -289,5 +291,6 @@ Une étape à la fois, sur la branche `site-v1`, fusionnée dans `main` par pull
 - Bandeau « This page is also available in English » sur la page française (§2) : oui / non.
 - Captures en anglais pour la page anglaise (§4.3) : oui / plus tard.
 - Adresse mail dédiée et lien du formulaire Google pour la ligne « Ton avis » (§4.9).
+- Relecture par Nathan des textes anglais de `en/index.html` (traduction faite à l'étape 5, termes de l'app à confirmer avec son `values-en/strings.xml`).
 
 Validé le 06/12/2026 : les textes du §4 (titre du hero compris) sont définitifs. Tout changement de texte passera par une mise à jour de cette SPEC.
