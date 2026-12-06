@@ -268,6 +268,7 @@ Une étape à la fois, sur la branche `site-v1`, fusionnée dans `main` par pull
    - Périmètre (décision du 06/12/2026) : `index.html`, `assets/css/style.css` et `assets/js/release.js` (vides), images déplacées dans `assets/img/` et `favicon.ico` à la racine. Les autres fichiers du §5.3 (`en/`, `404.html`, `robots.txt`, `sitemap.xml`, `.nojekyll`) sont créés à leur étape (5 et 6).
 2. **Styles** : `style.css` selon le §3, mobile d'abord, puis bureau (≥ 900 px). Utiliser les skills `impeccable` et `frontend-design` pour la mise en forme, dans le respect strict de la charte (§3).
 3. **Images** : intégrer les images déjà prêtes (§3.4) avec `width`, `height`, `srcset` et `alt` ; vérifier qu'aucune ne déforme la mise en page.
+   - Décision du 06/12/2026 : cette étape ajoute aussi les icônes SVG intégrées du §3.4 (icône de téléchargement du bouton du hero et 6 icônes des Fonctionnalités).
 4. **Version et téléchargement** : `release.js` (§1), lien de téléchargement, repli sans JavaScript.
 5. **Page anglaise** : `en/index.html`, drapeau et `hreflang` (§2).
 6. **SEO et fichiers annexes** : métadonnées, JSON-LD, `robots.txt`, `sitemap.xml`, `404.html`, `.nojekyll`, `README.md` (§5.4).
