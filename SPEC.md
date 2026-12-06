@@ -22,6 +22,7 @@ Rédigée le 06/12/2026. Les points marqués **(à valider)** attendent l'accord
   - Si l'appel échoue (hors ligne, quota de l'API dépassé), la ligne devient « Dernière version · Android 8 et plus ». Aucune erreur affichée.
   - La place de la ligne est réservée dès le départ, pour que la page ne bouge pas quand les infos arrivent (CLS nul).
   - Date au format de la langue de la page (`Intl.DateTimeFormat`), taille arrondie au Mo.
+  - Mise en œuvre (étape 4) : `assets/js/release.js` remplace seulement le `<span data-release>` (« Dernière version » par défaut) ; « · Android 8 et plus » reste écrit dans le HTML. Taille en Mo de 10⁶ octets, unité formatée par `Intl.NumberFormat` (« Mo » en français, « MB » en anglais). Espaces insécables dans chaque partie : la ligne ne se coupe qu'aux « · ».
 - Un lien secondaire, discret : « Toutes les versions » vers `https://github.com/joubz/gradirunning/releases`.
 - Pas de bouton Play Store, pas de QR code en v1.
 
