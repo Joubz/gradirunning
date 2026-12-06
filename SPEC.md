@@ -193,6 +193,12 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
 
 - Avant le pied de page, un rappel : « Prêt à courir ? » et le bouton **« Télécharger l'APK »** en contour jaune (pas en plein, §3.2).
 - Pied de page, en gris clair : « GradiRunning · fait par Joubz » · lien « Code source et versions sur GitHub » (vers le dépôt) · « Aucun cookie, aucun suivi. »
+- Ajout validé le 06/12/2026, comme l'écran Avis de l'app v7 : dans le pied de page, une ligne « Ton avis » avec deux liens :
+  - « Signaler un bug » → `mailto:FEEDBACK_EMAIL?subject=[GradiRunning]%20Bug%20(site)` ;
+  - « Proposer une idée » → `FEEDBACK_FORM_URL` (nouvel onglet, `rel="noopener"`).
+  - `FEEDBACK_EMAIL` et `FEEDBACK_FORM_URL` sont les mêmes que l'app (à fournir par Nathan). Tant qu'ils manquent, la ligne n'est pas affichée.
+  - Version anglaise : « Your feedback » · « Report a bug » · « Suggest an idea ».
+  - Les liens restent en gris (pas de jaune, §3.2), avec des zones tactiles de 48 px minimum (§5.4).
 
 ## 5. Exigences techniques
 
@@ -282,5 +288,6 @@ Une étape à la fois, sur la branche `site-v1`, fusionnée dans `main` par pull
 
 - Bandeau « This page is also available in English » sur la page française (§2) : oui / non.
 - Captures en anglais pour la page anglaise (§4.3) : oui / plus tard.
+- Adresse mail dédiée et lien du formulaire Google pour la ligne « Ton avis » (§4.9).
 
 Validé le 06/12/2026 : les textes du §4 (titre du hero compris) sont définitifs. Tout changement de texte passera par une mise à jour de cette SPEC.
