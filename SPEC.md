@@ -121,9 +121,9 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
 - Titre (h1) : **« Ton coach d'intervalles, téléphone en poche. »**
 - Sous-titre : « Prépare tes séances de fractionné, lance-les, range ton téléphone : GradiRunning t'annonce chaque bloc à la voix, même écran verrouillé. »
 - Bouton jaune plein : **« Télécharger l'APK »** (icône de téléchargement), puis la ligne d'infos du §1.
-- Trois pastilles sous le bouton : « Gratuit » · « Sans compte » · « 100 % hors ligne ».
+- Trois mentions sous le bouton : « Gratuit » · « Sans compte » · « 100 % hors ligne ». Décision de l'étape 7 (06/12/2026) : en texte gris simple séparé par des « · », sans fond ni bordure, pour ne pas ressembler à des boutons.
 - Le bouton et la ligne d'infos sont visibles sans défiler sur un téléphone de 360 × 740 px.
-- Mise en forme (étape 2) : contenu centré ; logo affiché à 260 px de large sur mobile et 320 px sur bureau, pour tenir dans le premier écran ; le lien « Toutes les versions » vient sous les pastilles ; la ligne d'infos réserve deux lignes sur mobile (une sur bureau).
+- Mise en forme (étape 2) : contenu centré ; logo affiché à 260 px de large sur mobile et 320 px sur bureau, pour tenir dans le premier écran ; sous les mentions, deux liens gris discrets : « Comment installer » (vers `#install`, ajouté à l'étape 7 le 06/12/2026 pour rapprocher l'aide du bouton ; en anglais « How to install ») · « Toutes les versions » ; la ligne d'infos réserve deux lignes sur mobile (une sur bureau).
 
 ### 4.3 Aperçu (captures d'écran)
 
@@ -140,14 +140,14 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
 | 6 | `calendrier.webp` | Calendrier | « Tes séances réalisées et à venir. » |
 
 - `nouveau-programme.webp` (formulaire) et `course-preparation.webp` (écran de course sur le bloc Préparation) sont fournis mais **non utilisés** en v1 : six captures suffisent.
-- Mobile : défilement horizontal avec accroche (`scroll-snap`), une capture et demie visible pour montrer qu'on peut glisser, légende sous chaque capture. Bureau : 3 par ligne.
+- Mobile : défilement horizontal avec accroche (`scroll-snap`), une capture et un morceau de la suivante visibles pour montrer qu'on peut glisser (capture à 72 % de la largeur, étape 7), légende sous chaque capture. Bureau : 3 par ligne.
 - Captures dans un cadre arrondi façon téléphone (CSS seulement, pas d'image de téléphone). `loading="lazy"` sur toutes, `alt` = la légende.
 - La page anglaise reprend les captures françaises en v1. Captures en anglais plus tard **(à valider)**.
 
 ### 4.4 Fonctionnalités
 
 - Titre (h2) : « Pensé pour courir, pas pour regarder ton écran »
-- 6 cartes (icône jaune, titre, une phrase) :
+- 6 fonctionnalités (icône jaune, titre, une phrase). Étape 7 : en lignes simples séparées par des traits fins, sans fond de carte ; les cartes sont gardées pour les 3 programmes du §4.5 :
   1. **Écran verrouillé** — « La séance continue téléphone en poche, écran éteint. »
   2. **Annonces vocales** — « Chaque bloc est annoncé : son nom, sa durée, l'allure à tenir et la répétition. »
   3. **Bips et vibrations** — « 3 bips avant chaque changement, et une vibration pour le sentir sans écouteurs. »
@@ -176,7 +176,7 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
 ### 4.7 Installer l'app
 
 - Titre (h2) : « Installer en 3 étapes »
-- Étapes numérotées (numéro en jaune) :
+- Étapes numérotées (numéro en jaune, en grand) :
   1. **Télécharge l'APK** — « Touche « Télécharger l'APK ». Ton navigateur peut prévenir que ce type de fichier peut être dangereux : c'est normal pour une app installée hors du Play Store, choisis « Télécharger quand même ». »
   2. **Ouvre le fichier** — « Ouvre gradirunning.apk depuis la notification ou tes Téléchargements. La première fois, Android te demande d'autoriser ton navigateur à installer des apps : active l'option, puis reviens. Si Play Protect affiche un avertissement, choisis « Installer quand même ». »
   3. **Règle la batterie** — « Pour que la séance ne soit jamais coupée écran verrouillé : dans les infos de l'app, Batterie → « Ne pas optimiser » ou « Sans restriction », et autorise l'activité en arrière-plan. C'est surtout important sur OnePlus, Xiaomi, Samsung et Huawei. »

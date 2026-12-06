@@ -68,6 +68,12 @@ h3 {
   font-weight: 700;
 }
 
+p,
+figcaption,
+summary {
+  text-wrap: pretty;
+}
+
 p {
   margin: 0;
 }
@@ -171,6 +177,7 @@ main > .hero {
 
 .hero-lead {
   max-width: 34rem;
+  text-wrap: wrap; /* "pretty" breaks inside "lance-les" */
   margin-top: 0.875rem;
   color: var(--text-2);
 }
@@ -190,15 +197,15 @@ main > .hero {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.5rem;
-  margin-top: 1rem;
+  column-gap: 0.5rem;
+  margin-top: 0.5rem;
+  color: var(--text-2);
 }
 
-.chips li {
-  padding: 0.375rem 0.875rem;
-  border-radius: 999px;
-  background: var(--surface);
-  border: 1px solid var(--border);
+/* Plain text facts, not buttons: separated by dots (SPEC 4.2). */
+.chips li + li::before {
+  content: "·";
+  margin-right: 0.5rem;
 }
 
 /* Buttons (SPEC 3.2): only the hero button is filled yellow. */
@@ -250,15 +257,16 @@ main > .hero {
   color: var(--text);
 }
 
-.hero .link-quiet {
+.hero-links {
   margin-top: 0.25rem;
+  color: var(--text-2);
 }
 
 /* Preview (SPEC 4.3): swipeable row on mobile, one and a half shots visible. */
 .shots {
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: 62%;
+  grid-auto-columns: 72%;
   gap: 1rem;
   margin-inline: calc(-1 * var(--gutter));
   padding: 0.25rem var(--gutter) 1rem;
@@ -291,13 +299,33 @@ main > .hero {
   color: var(--text-2);
 }
 
-/* Cards: features and training plans (SPEC 4.4, 4.5). */
-.cards {
+/* Features (SPEC 4.4): plain rows split by hairlines, no card box. */
+#features .cards {
+  display: grid;
+  column-gap: 2rem;
+}
+
+#features .cards li {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  align-content: start;
+  column-gap: 1rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+#features .cards .icon {
+  grid-row: span 2;
+  margin: 0;
+}
+
+/* Cards: training plans (SPEC 4.5). */
+#plans .cards {
   display: grid;
   gap: 0.75rem;
 }
 
-.cards li {
+#plans .cards li {
   padding: 1.25rem;
   border-radius: var(--radius);
   background: var(--surface);
@@ -353,7 +381,7 @@ main > .hero {
 
 .steps li {
   display: grid;
-  grid-template-columns: 2.5rem 1fr;
+  grid-template-columns: 3rem 1fr;
   column-gap: 1rem;
   counter-increment: step;
 }
@@ -362,7 +390,7 @@ main > .hero {
   content: counter(step);
   grid-row: span 2;
   color: var(--accent);
-  font-size: 2.25rem;
+  font-size: 3rem;
   font-weight: 800;
   line-height: 1;
   font-variant-numeric: tabular-nums;
@@ -478,9 +506,22 @@ main > .hero {
     overflow: visible;
   }
 
-  .cards {
+  #features .cards,
+  #plans .cards {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  #plans .cards {
     gap: 1rem;
+  }
+
+  #features .cards li {
+    grid-template-columns: 1fr;
+  }
+
+  #features .cards .icon {
+    grid-row: auto;
+    margin-bottom: 0.75rem;
   }
 
   .pair {
