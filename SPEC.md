@@ -94,6 +94,7 @@ Toutes les images sont **déjà prêtes** (préparées le 06/12/2026 à partir d
 - **Pas de logo de marque tierce** : la virgule Nike de la chaussure de l'icône source est effacée dans toutes les versions web (comme dans l'icône de l'app, SPEC de l'app §5). Ne jamais réutiliser `logo_icon_gradigang_running.png` brut sur le site.
 - WebP seulement pour les images de la page (tous les navigateurs actuels le lisent) ; PNG uniquement là où c'est attendu (favicon, `apple-touch-icon`, `og-image`).
 - Pas d'outil de build : pour changer une image, remplacer le fichier par un autre de même nom et de mêmes dimensions.
+- Étape 7 (06/12/2026, accord de Nathan) : `logo-full@2x.webp` réencodé en WebP avec perte (qualité 50, alpha 70), mêmes nom et dimensions (640 × 551), 176 Ko → 88 Ko, sans différence visible. LCP mobile mesuré en local : 2,8 s → 2,3 s.
 - Chaque image a `width` et `height` dans le HTML (pas de saut de mise en page) et un texte `alt` dans la langue de la page.
 - Icônes des fonctionnalités : icônes Material Symbols (les mêmes familles que l'app) **en SVG intégré dans le HTML**, pas de police d'icônes.
   - Choix (décision du 06/12/2026) : SVG officiels Material Symbols **Rounded**, non remplis, taille 24 (dépôt `google/material-design-icons`, dossier `symbols/web/`), copiés une fois dans le HTML. Bouton : `download`. Fonctionnalités, dans l'ordre : `lock`, `record_voice_over`, `vibration`, `music_note`, `repeat`, `event`.
