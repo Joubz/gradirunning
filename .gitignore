@@ -1,0 +1,6 @@
+# Claude Code skills (installed locally, not part of the site)
+.claude/skills/
+skills-lock.json
+.claude/agents/
+.claude/settings.local.json
+.impeccable/
