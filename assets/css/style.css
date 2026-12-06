@@ -165,6 +165,10 @@ main > .hero {
   margin-bottom: 1.25rem;
 }
 
+.hero h2 {
+  margin: 0;
+}
+
 .hero-lead {
   max-width: 34rem;
   margin-top: 0.875rem;

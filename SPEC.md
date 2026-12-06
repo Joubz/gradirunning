@@ -199,7 +199,7 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
   - « Signaler un bug » → `mailto:FEEDBACK_EMAIL?subject=[GradiRunning]%20Bug%20(site)` ;
   - « Proposer une idée » → `FEEDBACK_FORM_URL` (nouvel onglet, `rel="noopener"`).
   - `FEEDBACK_EMAIL` et `FEEDBACK_FORM_URL` sont les mêmes que l'app (à fournir par Nathan). Tant qu'ils manquent, la ligne n'est pas affichée.
-  - Reçu le 06/12/2026 : `FEEDBACK_EMAIL` = `gradirunning.app@gmail.com`. `FEEDBACK_FORM_URL` reste à fournir.
+  - Reçus le 06/12/2026 : `FEEDBACK_EMAIL` = `gradirunning.app@gmail.com` ; `FEEDBACK_FORM_URL` = `https://docs.google.com/forms/d/e/1FAIpQLSdaKX2ofovxJ6dDL_C57LzL80FLq-S3whHJXIZesHAApiTIRg/viewform`. La ligne est affichée, entre le lien GitHub et « Aucun cookie, aucun suivi. ».
   - Version anglaise : « Your feedback » · « Report a bug » · « Suggest an idea ».
   - Les liens restent en gris (pas de jaune, §3.2), avec des zones tactiles de 48 px minimum (§5.4).
 
@@ -215,6 +215,7 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
 
 - Le site est servi dans un sous-dossier (`/gradirunning/`) : **tous les liens et chemins sont relatifs** (`assets/css/style.css`, `../assets/…` depuis `en/`). Jamais de chemin commençant par `/`.
 - Exception : les URL absolues obligatoires (balises `canonical`, `hreflang`, `og:image`, `og:url`, sitemap) utilisent `https://joubz.github.io/gradirunning/…`.
+- Exception validée le 06/12/2026 : `404.html` contient `<base href="https://joubz.github.io/gradirunning/">`. GitHub Pages sert cette page pour toute adresse introuvable, à n'importe quelle profondeur ; la balise fait partir ses chemins relatifs de la racine du site. En local, la 404 s'affiche donc sans style tant que le site n'est pas en ligne.
 
 ### 5.3 Arborescence
 
@@ -237,6 +238,7 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
 ```
 
 - Aucun fichier APK dans le dépôt : l'APK est uniquement dans les Releases.
+- Textes de `404.html` (validés le 06/12/2026) : « Page introuvable » · « Cette page n'existe pas. » · bouton en contour « Retour à l'accueil » ; puis en anglais « Page not found » · « This page does not exist. » · « Back to home » (vers `en/`). Balise `noindex`.
 
 ### 5.4 Qualité (normes Google à jour)
 
@@ -292,7 +294,6 @@ Une étape à la fois, sur la branche `site-v1`, fusionnée dans `main` par pull
 
 - Bandeau « This page is also available in English » sur la page française (§2) : oui / non.
 - Captures en anglais pour la page anglaise (§4.3) : oui / plus tard.
-- Adresse mail dédiée et lien du formulaire Google pour la ligne « Ton avis » (§4.9).
 - Relecture par Nathan des textes anglais de `en/index.html` (traduction faite à l'étape 5, termes de l'app à confirmer avec son `values-en/strings.xml`).
 
 Validé le 06/12/2026 : les textes du §4 (titre du hero compris) sont définitifs. Tout changement de texte passera par une mise à jour de cette SPEC.
