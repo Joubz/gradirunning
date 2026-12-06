@@ -6,19 +6,24 @@
   <title>GradiRunning — minuteur d'intervalles pour la course à pied (Android)</title>
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0E0E0E">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/icon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="preload" as="image" href="assets/img/logo-full.webp" imagesrcset="assets/img/logo-full.webp 1x, assets/img/logo-full@2x.webp 2x" fetchpriority="high">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <span class="brand">GradiRunning</span>
+    <span class="brand"><img src="assets/img/icon-64.webp" srcset="assets/img/icon-64.webp 2x, assets/img/icon-64@2x.webp 4x" width="32" height="32" alt="">GradiRunning</span>
     <a class="lang-switch" href="en/" hreflang="en" lang="fr" aria-label="Langue&nbsp;: français, toucher pour passer en anglais">🇫🇷</a>
   </header>
 
   <main>
     <section class="hero">
+      <img class="hero-logo" src="assets/img/logo-full.webp" srcset="assets/img/logo-full.webp 1x, assets/img/logo-full@2x.webp 2x" width="320" height="276" alt="GradiRunning" fetchpriority="high">
       <h1>Ton coach d'intervalles, téléphone en poche.</h1>
       <p class="hero-lead">Prépare tes séances de fractionné, lance-les, range ton téléphone&nbsp;: GradiRunning t'annonce chaque bloc à la voix, même écran verrouillé.</p>
-      <p><a class="btn btn-primary" href="https://github.com/joubz/gradirunning/releases/latest/download/gradirunning.apk">Télécharger l'APK</a></p>
+      <p><a class="btn btn-primary" href="https://github.com/joubz/gradirunning/releases/latest/download/gradirunning.apk"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>Télécharger l'APK</a></p>
       <!-- Filled by assets/js/release.js (step 4); this text is the no-JS fallback. -->
       <p id="release-info" class="release-info">Dernière version · Android 8 et plus</p>
       <ul class="chips">
@@ -33,12 +38,12 @@
       <h2 id="preview-title">Aperçu</h2>
       <!-- Focusable so keyboard users can scroll it horizontally on mobile. -->
       <ul class="shots" tabindex="0" aria-labelledby="preview-title">
-        <li><figure><figcaption>Tes séances, prêtes à lancer.</figcaption></figure></li>
-        <li><figure><figcaption>Un seul grand chiffre, lisible d'un coup d'œil.</figcaption></figure></li>
-        <li><figure><figcaption>Débutant, nouvel objectif ou amélioration de temps.</figcaption></figure></li>
-        <li><figure><figcaption>Tes allures calculées pour ton objectif.</figcaption></figure></li>
-        <li><figure><figcaption>Un plan semaine par semaine, jusqu'au jour J.</figcaption></figure></li>
-        <li><figure><figcaption>Tes séances réalisées et à venir.</figcaption></figure></li>
+        <li><figure><img src="assets/img/screenshots/seances.webp" srcset="assets/img/screenshots/seances.webp 1x, assets/img/screenshots/seances@2x.webp 2x" width="360" height="729" loading="lazy" alt="Tes séances, prêtes à lancer."><figcaption>Tes séances, prêtes à lancer.</figcaption></figure></li>
+        <li><figure><img src="assets/img/screenshots/course.webp" srcset="assets/img/screenshots/course.webp 1x, assets/img/screenshots/course@2x.webp 2x" width="360" height="729" loading="lazy" alt="Un seul grand chiffre, lisible d'un coup d'œil."><figcaption>Un seul grand chiffre, lisible d'un coup d'œil.</figcaption></figure></li>
+        <li><figure><img src="assets/img/screenshots/programme.webp" srcset="assets/img/screenshots/programme.webp 1x, assets/img/screenshots/programme@2x.webp 2x" width="360" height="729" loading="lazy" alt="Débutant, nouvel objectif ou amélioration de temps."><figcaption>Débutant, nouvel objectif ou amélioration de temps.</figcaption></figure></li>
+        <li><figure><img src="assets/img/screenshots/apercu-allures.webp" srcset="assets/img/screenshots/apercu-allures.webp 1x, assets/img/screenshots/apercu-allures@2x.webp 2x" width="360" height="729" loading="lazy" alt="Tes allures calculées pour ton objectif."><figcaption>Tes allures calculées pour ton objectif.</figcaption></figure></li>
+        <li><figure><img src="assets/img/screenshots/apercu-semaine.webp" srcset="assets/img/screenshots/apercu-semaine.webp 1x, assets/img/screenshots/apercu-semaine@2x.webp 2x" width="360" height="729" loading="lazy" alt="Un plan semaine par semaine, jusqu'au jour J."><figcaption>Un plan semaine par semaine, jusqu'au jour J.</figcaption></figure></li>
+        <li><figure><img src="assets/img/screenshots/calendrier.webp" srcset="assets/img/screenshots/calendrier.webp 1x, assets/img/screenshots/calendrier@2x.webp 2x" width="360" height="729" loading="lazy" alt="Tes séances réalisées et à venir."><figcaption>Tes séances réalisées et à venir.</figcaption></figure></li>
       </ul>
     </section>
 
@@ -46,26 +51,32 @@
       <h2 id="features-title">Pensé pour courir, pas pour regarder ton écran</h2>
       <ul class="cards">
         <li>
+          <svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
           <h3>Écran verrouillé</h3>
           <p>La séance continue téléphone en poche, écran éteint.</p>
         </li>
         <li>
+          <svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 13c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4zm7.76-9.64l-1.68 1.69c.84 1.18.84 2.71 0 3.89l1.68 1.69c2.02-2.02 2.02-5.07 0-7.27zM20.07 2l-1.63 1.63c2.77 3.02 2.77 7.56 0 10.74L20.07 16c3.9-3.89 3.91-9.95 0-14z"/></svg>
           <h3>Annonces vocales</h3>
           <p>Chaque bloc est annoncé&nbsp;: son nom, sa durée, l'allure à tenir et la répétition.</p>
         </li>
         <li>
+          <svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M0 15h2V9H0v6zm3 2h2V7H3v10zm19-8v6h2V9h-2zm-3 8h2V7h-2v10zM16.5 3h-9C6.67 3 6 3.67 6 4.5v15c0 .83.67 1.5 1.5 1.5h9c.83 0 1.5-.67 1.5-1.5v-15c0-.83-.67-1.5-1.5-1.5zM16 19H8V5h8v14z"/></svg>
           <h3>Bips et vibrations</h3>
           <p>3&nbsp;bips avant chaque changement, et une vibration pour le sentir sans écouteurs.</p>
         </li>
         <li>
+          <svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
           <h3>Ta musique continue</h3>
           <p>Spotify baisse le temps d'une annonce, puis revient.</p>
         </li>
         <li>
+          <svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg>
           <h3>Blocs et circuits</h3>
           <p>Construis n'importe quelle séance&nbsp;: échauffement, 10&nbsp;×&nbsp;(1&nbsp;min vite / 1&nbsp;min marche), retour au calme.</p>
         </li>
         <li>
+          <svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
           <h3>Historique et calendrier</h3>
           <p>Retrouve chaque séance réalisée, jour par jour.</p>
         </li>

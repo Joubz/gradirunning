@@ -217,6 +217,11 @@ main > .hero {
   color: var(--on-accent);
 }
 
+.btn .icon {
+  flex: none;
+  fill: currentColor;
+}
+
 .btn-primary:hover {
   filter: brightness(1.08);
 }
@@ -299,6 +304,15 @@ main > .hero {
 
 .cards p {
   color: var(--text-2);
+}
+
+/* Feature icons are yellow (SPEC 3.2). */
+.cards .icon {
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin-bottom: 0.75rem;
+  fill: var(--accent);
 }
 
 #plans > p:first-of-type {
