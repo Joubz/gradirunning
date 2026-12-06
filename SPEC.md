@@ -36,6 +36,7 @@ Comme dans l'app : **français et anglais**, avec un drapeau pour passer de l'un
 - **Drapeau** en haut à droite, comme dans les Paramètres de l'app : il montre la langue actuelle (🇫🇷 sur la page française, 🇬🇧 sur la page anglaise). Un tap ouvre l'autre page, au même endroit de la page (même ancre si on est sur une section).
   - C'est un lien, nommé pour les lecteurs d'écran : « Langue : français, toucher pour passer en anglais » / « Language: English, tap to switch to French ».
   - Les drapeaux sont des emojis : rien à charger.
+  - Les sections ont les mêmes ancres (en anglais) sur les deux pages : `#preview`, `#features`, `#plans`, `#privacy`, `#install`, `#faq`, `#download`.
 - **Pas de redirection automatique** selon la langue du navigateur (Google la déconseille : elle empêche d'indexer l'autre version). **(à valider)** Option : sur la page française, si le navigateur est en anglais, un petit bandeau « This page is also available in English » avec un lien, fermable. Non prévu par défaut.
 - Les textes anglais sont la traduction fidèle des textes français du §4, au même ton (tutoiement → « you », phrases courtes). Termes de l'app repris de son `values-en/strings.xml` : « Session », « Block », « Circuit », « Pace », « Training plan », « Glossary »…
 
