@@ -195,7 +195,7 @@ Une seule page qui défile, sections dans cet ordre. Les textes ci-dessous sont 
 ### 4.9 Rappel de téléchargement et pied de page
 
 - Avant le pied de page, un rappel : « Prêt à courir ? » et le bouton **« Télécharger l'APK »** en contour jaune (pas en plein, §3.2).
-- Pied de page, en gris clair : « GradiRunning · fait par Joubz » · lien « Code source et versions sur GitHub » (vers le dépôt) · « Aucun cookie, aucun suivi. »
+- Pied de page, en gris clair : « GradiRunning · fait par Nathan Joubert » (« Nathan Joubert » est un lien vers son profil LinkedIn `https://www.linkedin.com/in/nathan-joubert-4b9612132/`, modifié le 07/12/2026) · lien « Code source et versions sur GitHub » (vers le dépôt) · « Aucun cookie, aucun suivi. »
 - Ajout validé le 06/12/2026, comme l'écran Avis de l'app v7 : dans le pied de page, une ligne « Ton avis » avec deux liens :
   - « Signaler un bug » → `mailto:FEEDBACK_EMAIL?subject=[GradiRunning]%20Bug%20(site)` ;
   - « Proposer une idée » → `FEEDBACK_FORM_URL` (nouvel onglet, `rel="noopener"`).
